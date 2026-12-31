@@ -1,0 +1,4 @@
+interface:
+  display_name: "Check Exhibition Board Clarity"
+  short_description: "Find print resolution issues and prioritize fixes"
+  default_prompt: "Use $exhibition-board-clarity to check this A3 PDF for soft images and small labels while preserving the approved layout."
