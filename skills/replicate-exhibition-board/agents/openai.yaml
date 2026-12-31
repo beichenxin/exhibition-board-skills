@@ -1,0 +1,4 @@
+interface:
+  display_name: "Recreate an Exhibition Board"
+  short_description: "Rebuild a board from a single approved layout"
+  default_prompt: "Use $replicate-exhibition-board to recreate this A3 layout with my approved artwork and editable captions."
