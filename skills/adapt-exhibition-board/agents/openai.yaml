@@ -1,0 +1,4 @@
+interface:
+  display_name: "Adapt an Exhibition Board"
+  short_description: "Fit new content or multiple references to one layout"
+  default_prompt: "Use $adapt-exhibition-board to fit this product display to a landscape sheet while keeping each caption with its image."
